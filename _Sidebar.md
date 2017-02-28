@@ -1,9 +1,7 @@
 * [Home](https://github.com/ee-ttss/hackAIR-Arduino/wiki)
 * [Getting Started](https://github.com/ee-ttss/hackAIR-Arduino/wiki/Getting-Started)
-* [Shield Assembly Guide](https://github.com/ee-ttss/hackAIR-Arduino/wiki/Shield-Assemlby)
-* [Create a node with the WiFi shield](https://github.com/ee-ttss/hackAIR-Arduino/wiki/Create-a-node-with-the-WiFi-shield)
-* [Sensor Guide](https://github.com/ee-ttss/hackAIR-Arduino/wiki/Sensor-Guide)
+* [Board Printing Guide](https://github.com/ee-ttss/hackAIR-Arduino/wiki/Shield-Assemlby)
+* [Board Assembly Guide](https://github.com/ee-ttss/hackAIR-Arduino/wiki/Create-a-node-with-the-WiFi-shield)
+* [Programming Guide](https://github.com/ee-ttss/hackAIR-Arduino/wiki/Sensor-Guide)
 * Advanced
-  * [Shield Pin Assignments](https://github.com/ee-ttss/hackAIR-Arduino/wiki/Shield-Pin-Assignments)
-  * [Sensor Hookup Guide](https://github.com/ee-ttss/hackAIR-Arduino/wiki/Sensor-Hookup-Guide)
-  * [Library Documentation](https://github.com/ee-ttss/hackAIR-Arduino/wiki/Library-Documentation)
+  * [Customize PSoC Creator Project](https://github.com/ee-ttss/hackAIR-Arduino/wiki/Shield-Pin-Assignments)
