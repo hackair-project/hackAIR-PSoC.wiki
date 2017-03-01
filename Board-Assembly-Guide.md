@@ -1,4 +1,4 @@
-##List of available boards
+##Instructions for each available board
 
 ###SEN0177
 
