@@ -5,6 +5,6 @@ The PSoC BLE is an embedded platform created for the rapid development of Blueto
 
 
 ## How to build a hackAIR BLE node
-The shield can either ordered from a [PCB manufacturer](https://oshpark.com/shared_projects/0MF7hVlR) or you make make it yourself at home (PCB etching). Assembly instructions and bill of materials (what you need to buy) for the shield are available [here](https://github.com/ee-ttss/hackAIR-Arduino/wiki/Shield-Assemlby).
+The boards can either ordered from a [PCB manufacturer](https://oshpark.com/shared_projects/0MF7hVlR) or you make make it yourself at home (PCB etching). For more info visit the [board Printing guide](https://github.com/hackair-project/hackAIR-PSoC/wiki/Board-Printing-Guide).
 
 ## Which sensor board should I use
