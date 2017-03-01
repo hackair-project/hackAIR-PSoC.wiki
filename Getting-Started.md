@@ -8,3 +8,4 @@ The PSoC BLE is an embedded platform created for the rapid development of Blueto
 The boards can either ordered from a [PCB manufacturer](https://github.com/hackair-project/hackAIR-PSoC/wiki/Board-Printing-Guide) or you can make it yourself at home (PCB etching). For more info visit the [board printing guide](https://github.com/hackair-project/hackAIR-PSoC/wiki/Board-Printing-Guide).
 
 ## Which sensor board should I use
+The necessary board is chosen according to the sensor of your preference.
