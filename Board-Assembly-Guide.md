@@ -1,11 +1,11 @@
 ##Instructions for each available board
 
-###SEN0177
+###1. SEN0177
 
-###SDS011
+###2. SDS011
 
-###PPD42
+###3. PPD42
 
-###GP2Y1010AU0F
+###4. GP2Y1010AU0F
 
-###DN7C3CA006 
+###5. DN7C3CA006 
