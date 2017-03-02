@@ -14,3 +14,5 @@ Browse to the file by clicking the open button.
 [[ images/psocprog.PNG ]]
 
 Upload to the device using the program button.
+
+[[ images/psocprogprog.PNG ]]
