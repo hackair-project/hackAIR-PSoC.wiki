@@ -1,5 +1,5 @@
 ## Acquiring a programmer module
-After receiving your PSoC 5LP Prototyping Kit proceed to detach the programmer module by breaking at the indicated area.
+After receiving your [PSoC 5LP Prototyping Kit](http://export.farnell.com/cypress-semiconductor/cy8ckit-059/dev-board-psoc-5-prototyping/dp/2476010?CMP=KNC-GGR-GEN-KWL-CYPRESS_SEMICONDUCTOR&mckv=_dc|pcrid|149067759966|&gclid=CKC-nq30t9ICFQqdGwod8qwNEw) proceed to detach the programmer module by breaking at the indicated area.
 
 [[ images/psoc5prot.jpg ]]
 ## Installing PSoC Programmer
