@@ -8,6 +8,10 @@ Download the installer from [here](http://www.cypress.com/documentation/software
 Solder a 5-pin header facing upward on the programmer board and connect to the Bluetooth module as seen below.
 
 [[ images/CY5671_Prog.png ]]
+
+| Connect Module | Connect USB |
+| ---  | --- |
+| [[ images/miniprog_connect.jpg ]] | [[ images/miniprog_usb.jpg ]] |
 ## Programming the device with the proper .hex file
 Browse to the file by clicking the open button.
 
