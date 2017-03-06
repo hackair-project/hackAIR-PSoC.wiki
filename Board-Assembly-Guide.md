@@ -1,6 +1,8 @@
 ##Instructions for each available board
 
 ###1. SEN0177
+To make your own BLE sensor node using SEN0177, you will need the following items:
+
 | Part | Description |
 | ---  | --- |
 | SEN0177 PCB | The PSoC BLE Node PCB for SEN0177, follow these [instructions](https://github.com/hackair-project/hackAIR-PSoC/wiki/Board-Printing-Guide) to order or make one |
@@ -12,6 +14,8 @@
 | Resistors | You will need two `680Ω` resistors. |
 
 ###2. SDS011
+To make your own BLE sensor node using SDS011, you will need the following items:
+
 | Part | Description |
 | ---  | --- |
 | SDS011 PCB | The PSoC BLE Node PCB for SDS011, follow these [instructions](https://github.com/hackair-project/hackAIR-PSoC/wiki/Board-Printing-Guide) to order or make one |
@@ -22,6 +26,8 @@
 | LEDs | You will need two 3mm LEDs at any color of your choice. |
 | Resistors | You will need two `680Ω` resistors. |
 ###3. PPD42
+To make your own BLE sensor node using PPD42, you will need the following items:
+
 | Part | Description |
 | ---  | --- |
 | PPD42 PCB | The PSoC BLE Node PCB for PPD42, follow these [instructions](https://github.com/hackair-project/hackAIR-PSoC/wiki/Board-Printing-Guide) to order or make one |
@@ -32,6 +38,8 @@
 | LEDs | You will need two 3mm LEDs at any color of your choice. |
 | Resistors | You will need two `680Ω` resistors. |
 ###4. GP2Y1010AU0F
+To make your own BLE sensor node using GP2Y1010AU0F, you will need the following items:
+
 | Part | Description |
 | ---  | --- |
 | GP2Y1010AU0F PCB | The PSoC BLE Node PCB for GP2Y1010AU0F, follow these [instructions](https://github.com/hackair-project/hackAIR-PSoC/wiki/Board-Printing-Guide) to order or make one |
@@ -43,6 +51,8 @@
 | Resistors | You will need one `150Ω` and two `680Ω` resistors. |
 | Capacitors | You will need one `220uF` capacitor. |
 ###5. DN7C3CA006 
+To make your own BLE sensor node using DN7C3CA006 , you will need the following items:
+
 | Part | Description |
 | ---  | --- |
 | DN7C3CA006 PCB | The PSoC BLE Node PCB for DN7C3CA006, follow these [instructions](https://github.com/hackair-project/hackAIR-PSoC/wiki/Board-Printing-Guide) to order or make one |
