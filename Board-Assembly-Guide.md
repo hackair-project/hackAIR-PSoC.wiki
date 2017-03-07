@@ -9,9 +9,21 @@ To make your own BLE sensor node using SEN0177, you will need the following item
 | PSoC BLE Module | You will need one PSoC BLE module. The boards are compatible [CY5671](http://www.cypress.com/documentation/development-kitsboards/cy5671-proc-ble-module), to use other similar modules you will need to change the [PSoC Creator project](https://github.com/hackair-project/hackAIR-PSoC/wiki/Customize-Project) settings. |
 | SEN0177 | A Laser-based dust sensor you can find here. |
 | USB Module | A micro USB breakout board that will be used to power the board, you can order one [here](https://www.sparkfun.com/products/12035). |
-| Pin Headers | You need [2.54mm single headers](https://www.sparkfun.com/products/116) and [2.54mm double headers](https://www.sparkfun.com/products/12791). |
+| Pin Headers | You need a [6-pin 2.54mm female header](https://www.sparkfun.com/products/11894) and [2.54mm double headers](https://www.sparkfun.com/products/12791). |
 | LEDs | You will need two 3mm LEDs at any color of your choice. |
 | Resistors | You will need two `680Ω` resistors. |
+
+After gathering the above follow these steps to assemble your board (the bottom layer of your PCB is marked with blue):
+
+| Step                                     | Board | Part |
+| ---------------------------------------- | ----- | ---- |
+| 1. Solder the 2x10 & 2x12 headers        |       |      |
+| 2. Solder the single 6-pin female header |       |      |
+| 3. Solder the 3mm LEDs                   |       |      |
+| 4. Solder the resistors                  |       |      |
+| 5. Solder the micro USB Module           |       |      |
+| 6. Connect the programmed BLE Module     |       |      |
+| 7. Connect the sensor                    |       |      |
 
 ###2. SDS011
 To make your own BLE sensor node using SDS011, you will need the following items:
