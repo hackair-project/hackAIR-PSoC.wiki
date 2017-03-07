@@ -17,7 +17,7 @@ After gathering the above follow these steps to assemble your board (the bottom 
 
 | Step                                     | Board | Part |
 | ---------------------------------------- | ----- | ---- |
-| 1. Solder the 2x10 & 2x12 headers        |    [[ images/assembly/SEN0177/1.PNG ]]   |      |
+| 1. Solder the 2x10 & 2x12 headers        |    [[ images/assembly/SEN0177/1.PNG ]]   |  [[ images/assembly/SEN0177/1.PNG ]]     |
 | 2. Solder the single 6-pin female header |       |      |
 | 3. Solder the 3mm LEDs                   |       |      |
 | 4. Solder the resistors                  |       |      |
