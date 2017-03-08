@@ -17,13 +17,13 @@ After gathering the above follow these steps to assemble your board (the bottom 
 
 | Step                                     | Board | Part |
 | ---------------------------------------- | ----- | ---- |
-| 1. Solder the 2x10 & 2x12 headers        |    [[ images/assembly/SEN0177/1.PNG ]]   |  [[ images/assembly/SEN0177/1.PNG ]]     |
-| 2. Solder the single 6-pin female header |       |      |
-| 3. Solder the 3mm LEDs                   |       |      |
-| 4. Solder the resistors                  |       |      |
-| 5. Solder the micro USB Module           |       |      |
-| 6. Connect the programmed BLE Module     |       |      |
-| 7. Connect the sensor                    |       |      |
+| 1. Solder the 2x10 & 2x12 headers        |    [[ images/assembly/SEN0177/1.PNG | height = 300px  ]]   |  [[ images/assembly/parts/dual_.jpg | height = 200px ]]     |
+| 2. Solder the single 6-pin female header |    [[ images/assembly/SEN0177/2.PNG | height = 300px  ]]   |  [[ images/assembly/parts/female_header.jpg | height = 200px ]]     |
+| 3. Solder the 3mm LEDs                   |    [[ images/assembly/SEN0177/3.PNG | height = 300px  ]]   |  [[ images/assembly/parts/led.jpg | height = 200px ]]     |
+| 4. Solder the resistors                  |    [[ images/assembly/SEN0177/4.PNG | height = 300px  ]]   |  [[ images/assembly/parts/dual_.jpg | height = 200px ]]     |
+| 5. Solder the micro USB Module           |    [[ images/assembly/SEN0177/6.PNG | height = 300px  ]]   |  [[ images/assembly/parts/usb.jpg | height = 200px ]]     |
+| 6. Connect the programmed BLE Module     |    [[ images/assembly/SEN0177/5.PNG | height = 300px  ]]   |  [[ images/assembly/parts/CY5671.png | height = 200px ]]     |
+| 7. Connect the sensor                    |    [[ images/assembly/SEN0177/2.PNG | height = 300px  ]]   |  [[ images/assembly/parts/dual_.jpg | height = 200px ]]     |
 
 ###2. SDS011
 To make your own BLE sensor node using SDS011, you will need the following items:
