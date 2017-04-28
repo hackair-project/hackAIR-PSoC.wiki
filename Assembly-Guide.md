@@ -1,6 +1,6 @@
-##Assembly Instructions without base PCB (Only for SEN0177, SDS011 and PPD42)
+## Assembly Instructions without base PCB (Only for SEN0177, SDS011 and PPD42)
 
-###1. Parts list 
+### 1. Parts list 
 To make your own BLE sensor node, you will need the following items:
 
 | Part            | Description                              |
@@ -12,20 +12,20 @@ To make your own BLE sensor node, you will need the following items:
 
 After gathering the above follow the next steps to assemble your node.
 
-###2. Soldering the micro-USB module
+### 2. Soldering the micro-USB module
 To make your own BLE sensor node using SDS011, you will need the following items:
 
 
-###3. Connecting the sensor
+### 3. Connecting the sensor
 To make your own BLE sensor node using PPD42, you will need the following items:
 
-- #####SEN0177
+- ##### SEN0177
 
 
-- #####SDS011
+- ##### SDS011
 
 
 
-- #####PPD42
+- ##### PPD42
 
 
