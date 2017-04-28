@@ -22,7 +22,7 @@ After gathering the above follow these steps to assemble your board (the bottom 
 | 3. Solder the 3mm LEDs                   |    [[ images/assembly/SEN0177/3.PNG | width = 150px  ]]   |  [[ images/assembly/parts/led.jpg | height = 200px ]]     |
 | 4. Solder the resistors                  |    [[ images/assembly/SEN0177/4.PNG | width = 150px  ]]   |  [[ images/assembly/parts/res.jpg | height = 200px ]]     |
 | 5. Solder the micro USB Module           |    [[ images/assembly/SEN0177/6.PNG | width = 150px  ]]   |  [[ images/assembly/parts/usb.jpg | height = 200px ]]     |
-| 6. Connect the programmed BLE Module     |    [[ images/assembly/SEN0177/5.PNG | width = 150px  ]]   |  [[ images/assembly/parts/CY5671.png | height = 200px ]]     |
+| 6. Connect the programmed BLE Module to the matching headers    |    [[ images/assembly/SEN0177/5.PNG | width = 150px  ]]   |  [[ images/assembly/parts/CY5671.png | height = 200px ]]     |
 | 7. Connect the sensor                    |    [[ images/assembly/SEN0177/2.PNG | width = 150px  ]]   |  [[ images/assembly/parts/SEN0177.jpg | height = 200px ]]     |
 
 ###2. SDS011
