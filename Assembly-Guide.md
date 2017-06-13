@@ -26,9 +26,9 @@ Use three M/F jumper wires to connect the sensor to the PSoC BLE module as seen 
 
 
 - ##### SDS011
-
+[[ images/assembly/No-board/SDS011.jpg ]]
 
 
 - ##### PPD42
-
+[[ images/assembly/No-board/PPD42.jpg ]]
 
