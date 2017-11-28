@@ -1,10 +1,11 @@
-## Acquiring a programmer module
-After receiving your [PSoC 5LP Prototyping Kit](http://export.farnell.com/cypress-semiconductor/cy8ckit-059/dev-board-psoc-5-prototyping/dp/2476010?CMP=KNC-GGR-GEN-KWL-CYPRESS_SEMICONDUCTOR&mckv=_dc|pcrid|149067759966|&gclid=CKC-nq30t9ICFQqdGwod8qwNEw) proceed to detach the programmer module by breaking at the indicated area.
+## Programming instructions
+
+### 1. Prepare the programmer module
+Take your [PSoC 5LP Prototyping Kit](http://export.farnell.com/cypress-semiconductor/cy8ckit-059/dev-board-psoc-5-prototyping/dp/2476010?CMP=KNC-GGR-GEN-KWL-CYPRESS_SEMICONDUCTOR&mckv=_dc|pcrid|149067759966|&gclid=CKC-nq30t9ICFQqdGwod8qwNEw) and proceed to detach the programmer module by breaking at the indicated area.
 
 [[ images/psoc5prot.jpg ]]
-## Installing PSoC Programmer
-Download the installer from [here](http://www.cypress.com/documentation/software-and-drivers/psoc-programmer-3245) and run on any Windows computer.
-## Connecting the device
+
+### 2. Connect the device
 Solder a 5-pin header facing upward on the programmer board and connect to the Bluetooth module as seen below.
 
 [[ images/CY5671_Prog.png ]]
@@ -12,7 +13,13 @@ Solder a 5-pin header facing upward on the programmer board and connect to the B
 | Connect Module | Connect USB |
 | ---  | --- |
 | [[ images/miniprog_connect.jpg ]] | [[ images/miniprog_usb.jpg ]] |
-## Programming the device with the proper .hex file
+
+### 3. Install PSoC Programmer
+Download the installer from [here](http://www.cypress.com/documentation/software-and-drivers/psoc-programmer-3245) and run on any Windows computer.
+
+## 4. Programme the device with the proper .hex file
+You can find the .hex file for your sensor in the [repository](https://github.com/hackair-project/hackAIR-PSoC).
+
 Browse to the file by clicking the open button.
 
 [[ images/psocprog.PNG ]]
