@@ -17,7 +17,7 @@ Solder a 5-pin header facing upward on the programmer board and connect to the B
 ### 3. Install PSoC Programmer
 Download the installer from [here](http://www.cypress.com/documentation/software-and-drivers/psoc-programmer-3245) and run on any Windows computer.
 
-## 4. Programme the device with the proper .hex file
+### 4. Programme the device with the proper .hex file
 You can find the .hex file for your sensor in the [repository](https://github.com/hackair-project/hackAIR-PSoC).
 
 Browse to the file by clicking the open button.
@@ -27,3 +27,6 @@ Browse to the file by clicking the open button.
 Upload to the device using the program button.
 
 [[ images/psocprogprog.PNG ]]
+
+### 5. Measure air quality
+Now you can disconnect your sensor from the programmer and the computer. Power it up with your USB power bank and 

@@ -1,4 +1,4 @@
-## Assembly Instructions (for SEN0177, SDS011 and PPD42)
+## Assembly instructions (for SEN0177, SDS011 and PPD42)
 
 After gathering the materials follow the next steps to assemble your node.
 
